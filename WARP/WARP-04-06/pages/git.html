@@ -1,0 +1,163 @@
+
+<!doctype html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Git - Student IT Knowledge Base</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <header>
+        <h1>Git — WARP</h1>
+        <p>Podstawowe polecenia systemu kontroli wersji Git.</p>
+
+        <nav>
+            <a href="../index.html">Strona główna</a>
+            <a href="bash.html">Bash</a>
+            <a href="git.html">Git</a>
+            <a href="dotnet-cli.html">.NET CLI</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Wprowadzenie</h2>
+
+            <p>
+                <strong>Git</strong> to rozproszony system
+                kontroli wersji, który pozwala śledzić zmiany
+                w plikach i współpracować nad projektami.
+            </p>
+        </section>
+
+        <section>
+            <h2>Podstawowe polecenia</h2>
+
+            <div class="table-scroll">
+                <table class="command-table">
+                    <caption>Polecenia systemu Git</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Polecenie</th>
+                            <th scope="col">Przykład</th>
+                            <th scope="col">Opis</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>git clone</code></td>
+                            <td><code>git clone URL</code></td>
+                            <td>Klonuje istniejące repozytorium.</td>
+                        </tr>
+                        <tr>
+                            <td><code>git status</code></td>
+                            <td><code>git status</code></td>
+                            <td>Pokazuje aktualny stan repozytorium.</td>
+                        </tr>
+                        <tr>
+                            <td><code>git add</code></td>
+                            <td><code>git add index.html</code></td>
+                            <td>Dodaje zmiany do obszaru staging.</td>
+                        </tr>
+                        <tr>
+                            <td><code>git commit</code></td>
+                            <td><code>git commit -m "Add page"</code></td>
+                            <td>Zapisuje przygotowane zmiany w historii.</td>
+                        </tr>
+                        <tr>
+                            <td><code>git push</code></td>
+                            <td><code>git push origin main</code></td>
+                            <td>Wysyła lokalne commity do repozytorium
+                                zdalnego.</td>
+                        </tr>
+                        <tr>
+                            <td><code>git pull</code></td>
+                            <td><code>git pull --ff-only origin main</code></td>
+                            <td>Pobiera i integruje zmiany z repozytorium
+                                zdalnego.</td>
+                        </tr>
+                        <tr>
+                            <td><code>git fetch</code></td>
+                            <td><code>git fetch origin</code></td>
+                            <td>Pobiera informacje i commity
+                                bez scalania z bieżącą gałęzią.</td>
+                        </tr>
+                        <tr>
+                            <td><code>git branch</code></td>
+                            <td><code>git branch</code></td>
+                            <td>Wyświetla lokalne gałęzie repozytorium.</td>
+                        </tr>
+                        <tr>
+                            <td><code>git switch</code></td>
+                            <td><code>git switch main</code></td>
+                            <td>Przełącza na wskazaną gałąź.</td>
+                        </tr>
+                        <tr>
+                            <td><code>git log</code></td>
+                            <td><code>git log --oneline</code></td>
+                            <td>Wyświetla historię commitów
+                                w skróconej postaci.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Praca z Git i GitHub</h2>
+
+            <ol>
+                <li>
+                    Przełącz się na <code>main</code>
+                    i pobierz najnowsze zmiany.
+                </li>
+                <li>Utwórz nowy branch.</li>
+                <li>Wprowadź i przetestuj zmiany w plikach.</li>
+                <li>Dodaj zmiany i wykonaj commit.</li>
+                <li>Wyślij branch do GitHuba.</li>
+                <li>Utwórz Pull Request do <code>main</code>.</li>
+                <li>Sprawdź zmiany i wykonaj merge.</li>
+            </ol>
+
+            <h3>Przykładowy workflow</h3>
+
+            <pre><code>git switch main
+git pull --ff-only origin main
+git switch -c feature/new-page
+
+git status
+git add index.html
+git commit -m "feat: add new page"
+git push -u origin feature/new-page</code></pre>
+
+            <p class="info-note">
+                Przed wykonaniem commita użyj
+                <code>git status</code>, aby sprawdzić,
+                jakie pliki zostały zmienione.
+            </p>
+        </section>
+
+        <section>
+            <h2>Dokumentacja</h2>
+
+            <ul>
+                <li>
+                    <a href="../docs/warp/git.md">
+                        Oryginalna ściąga Markdown
+                    </a>
+                </li>
+                <li>
+                    <a href="https://git-scm.com/docs">
+                        Oficjalna dokumentacja Git
+                    </a>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Student IT Knowledge Base — projekt edukacyjny.</p>
+    </footer>
+</body>
+</html>

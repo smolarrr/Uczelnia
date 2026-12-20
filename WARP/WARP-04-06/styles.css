@@ -1,0 +1,186 @@
+
+:root {
+    --page: #0f172a;
+    --surface: #172033;
+    --text: #e5edf7;
+    --muted: #a8b3c7;
+    --accent: #5eead4;
+    --line: #334155;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--page);
+    color: var(--text);
+    font-family: system-ui, sans-serif;
+    line-height: 1.6;
+}
+
+header, main, footer {
+    width: calc(100% - 32px);
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+header {
+    padding: 32px 0 16px;
+    border-bottom: 1px solid var(--line);
+}
+
+main {
+    padding: 24px 0;
+}
+
+footer {
+    padding: 16px 0;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    text-align: center;
+}
+
+section {
+    margin-bottom: 24px;
+}
+
+h1 {
+    font-size: 32px;
+    margin: 0 0 8px;
+}
+
+h2 {
+    font-size: 24px;
+    margin: 0 0 16px;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+a {
+    color: var(--accent);
+}
+
+a:hover {
+    color: var(--text);
+}
+
+a:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 24px;
+}
+
+nav a {
+    padding: 8px 16px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    border-color: var(--accent);
+}
+
+/* Information notes */
+
+.info-note {
+    padding: 16px;
+    border-left: 4px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    background: var(--surface);
+}
+
+/* Topic list */
+
+.topic-list {
+    display: grid;
+    gap: 12px;
+    padding: 0;
+    list-style: none;
+}
+
+.topic-list li {
+    padding: 14px 16px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--surface);
+}
+
+/* Command tables */
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+.command-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--surface);
+}
+
+.command-table caption {
+    margin-bottom: 8px;
+    text-align: left;
+    font-weight: 700;
+}
+
+.command-table th,
+.command-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+}
+
+.command-table th {
+    color: var(--accent);
+}
+
+/* Code */
+
+code {
+    font-family: monospace;
+    color: var(--accent);
+}
+
+pre {
+    padding: 16px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+/* Mobile devices */
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    nav a {
+        padding: 8px 12px;
+    }
+
+    .command-table th,
+    .command-table td {
+        padding: 8px 12px;
+    }
+}

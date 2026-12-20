@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Wpr.Lab10.Bestiary")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+da2e5abfbaf884b44bd47ab8d385bcea1cbb6605")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+391ea9b46a5e19acdfb090e21d53fca5b01051ab")]
 [assembly: System.Reflection.AssemblyProductAttribute("Wpr.Lab10.Bestiary")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Wpr.Lab10.Bestiary")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

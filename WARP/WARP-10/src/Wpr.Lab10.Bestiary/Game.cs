@@ -4,6 +4,7 @@ namespace Wpr.Lab10.Bestiary;
 public class Game
 {
     private List<Monster> monsters;
+    private List<Tile> tiles;
     private MapRenderer renderer;
     private Player player;
     private bool playing;
@@ -11,6 +12,7 @@ public class Game
     public Game()
     {
         monsters = new MonsterLoader().Load();
+        tiles = new TileLoader().Load();
         renderer = new MapRenderer();
         player = new Player(1, 1);
         playing = true;
@@ -23,7 +25,7 @@ public class Game
         {
             // Console.Clear();
             AnsiConsole.Clear();
-            renderer.Draw(player, monsters);
+            renderer.Draw(player, monsters, tiles);
             Console.WriteLine("Strzałki/WASD — ruch | Q — koniec");
             ConsoleKey key = Console.ReadKey(true).Key;
 
@@ -39,11 +41,13 @@ public class Game
     private void ShowEncounter()
     {
         Monster? monster = FindMonster(player.X, player.Y);
+        Tile? tile = FindTile(player.X, player.Y);
+
         if (monster != null)
         {
             string path = Path.Combine(AppContext.BaseDirectory, "Assets", "Monsters", monster.ImageFile);
 
-            AnsiConsole.MarkupLine("\\n[bold yellow]Spotkanie: " +Markup.Escape(monster.Name) + "[/]");
+            AnsiConsole.MarkupLine("\n[bold yellow]Spotkanie: " +Markup.Escape(monster.Name) + "[/]");
             AnsiConsole.MarkupLine("HP: [bold red]" + monster.Health + "[/]");
             AnsiConsole.MarkupLine("Zagrożenie: " + Markup.Escape(monster.Threat));
             if (File.Exists(path))
@@ -55,8 +59,11 @@ public class Game
             {
                 AnsiConsole.MarkupLine("[grey]Brak obrazka: " + Markup.Escape(monster.ImageFile) + "[/]");
             }
-            // Console.WriteLine("\nSpotykasz: " + monster.Name);
-            // Console.WriteLine("Punkty życia: " + monster.Health);
+            Console.ReadKey(true);
+        }
+        else if (tile != null)
+        {
+        AnsiConsole.Write(new Text($"\nTeren: {tile.Type}\n",new Style(foreground: renderer.TileColor(tile.Type))));
             Console.ReadKey(true);
         }
     }
@@ -66,6 +73,15 @@ public class Game
         foreach (Monster monster in monsters)
         {
             if (monster.X == x && monster.Y == y) return monster;
+        }
+
+        return null;
+    }
+        private Tile? FindTile(int x, int y)
+    {
+        foreach (Tile tile in tiles)
+        {
+            if (tile.X == x && tile.Y == y) return tile;
         }
 
         return null;

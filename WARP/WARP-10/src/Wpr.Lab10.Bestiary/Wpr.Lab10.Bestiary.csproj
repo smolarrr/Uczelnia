@@ -12,6 +12,7 @@
   </ItemGroup>
   <ItemGroup>
     <None Update="Data\monsters.csv" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Data\tiles.csv" CopyToOutputDirectory="PreserveNewest" />
     <None Update="Assets\Monsters\*.png" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

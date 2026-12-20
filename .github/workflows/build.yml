@@ -9,7 +9,7 @@ on:
       - main
 env:
   DOTNET_VERSION: 10.0.x
-  PROJECT_PATH: ./WARP/WARP-07/Zadania.csproj
+  PROJECT_PATH: ./WARP/WARP-07-08/Zadania.csproj
 
 jobs:
   build:

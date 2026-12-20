@@ -1,4 +1,5 @@
-﻿Console.Write("Jakie zadanie wariacie: ");
+
+Console.Write("Jakie zadanie wariacie (1-6): ");
 string wybor = Console.ReadLine()!;
 
 switch (wybor)
@@ -34,170 +35,340 @@ switch (wybor)
 
 void Zadanie1()
 {
-    string imie = "Ruslan";
-    char symbol = '$';
-    int poziom = 1;
-    int zloto = 0;
-    double wagaPlecaka = 0.3;
-    bool maMape = false;
+    Console.Write("Podaj liczbę: ");
+    int liczba = int.Parse(Console.ReadLine()!);
 
-    Console.WriteLine("\n=== Ekwipunek ===");
-    Console.WriteLine($"Imie: {imie}");
-    Console.WriteLine($"Symbol: {symbol}");
-    Console.WriteLine($"Poziom: {poziom}");
-    Console.WriteLine($"Zloto: {zloto}");
-    Console.WriteLine($"Waga plecaka: {wagaPlecaka}");
-    Console.WriteLine($"Ma mapę: {maMape}");
-
-    poziom = 2;
-    zloto = 100;
-
-    Console.WriteLine("=== Ekwipunek po zmianach ===");
-    Console.WriteLine($"Imie: {imie}");
-    Console.WriteLine($"Symbol: {symbol}");
-    Console.WriteLine($"Poziom: {poziom}");
-    Console.WriteLine($"Zloto: {zloto}");
-    Console.WriteLine($"Waga plecaka: {wagaPlecaka}");
-    Console.WriteLine($"Ma mapę: {maMape}");
+    if (liczba % 2 == 0)
+    {
+        Console.WriteLine("Liczba jest parzysta.");
+    }
+    else
+    {
+        Console.WriteLine("Liczba jest nieparzysta.");
+    }
 }
+
 void Zadanie2()
 {
-    int doswiadczenie = 0;
-    int zloto = 50;
-    int numerTreningu = 1;
+    Console.Write("Podaj kierunek wyprawy: ");
+    string kierunek = Console.ReadLine()!.Trim().ToLower();
 
-    Console.WriteLine($"\n=== Stan początkowy ===");
-    Console.WriteLine($"Doświadczenie: {doswiadczenie}");
-    Console.WriteLine($"Złoto: {zloto}");
-    Console.WriteLine($"Numer treningu: {numerTreningu}");
+    switch (kierunek)
+    {
+        case "północ":
+            Console.WriteLine("Wyruszasz w stronę gór.");
+            break;
 
-    doswiadczenie += 25;
-    doswiadczenie *= 2;
-    zloto -= 8;
-    zloto += 15;
-    numerTreningu++;
+        case "południe":
+            Console.WriteLine("Wyruszasz w stronę pustyni.");
+            break;
 
-    Console.WriteLine($"=== Stan po zmianach ===");
-    Console.WriteLine($"Doświadczenie: {doswiadczenie}");
-    Console.WriteLine($"Złoto: {zloto}");
-    Console.WriteLine($"Numer treningu: {numerTreningu}");
+        case "wschód":
+            Console.WriteLine("Wyruszasz w stronę lasu.");
+            break;
+
+        case "zachód":
+            Console.WriteLine("Wyruszasz w stronę morza.");
+            break;
+
+        default:
+            Console.WriteLine("Nieznany kierunek.");
+            break;
+    }
 }
 
 void Zadanie3()
 {
-    Console.Write("\nPodaj liczbę racji: ");
-    int racje = int.Parse(Console.ReadLine()!);
-    Console.Write("Podaj liczbę członków: ");
-    int czlonkowie = int.Parse(Console.ReadLine()!);
-    Console.Write("Podaj liczbę dni wyprawy: ");
-    int dniWyprawy = int.Parse(Console.ReadLine()!);
+    Console.Write("Podaj swój wiek: ");
+    int wiek = int.Parse(Console.ReadLine()!);
 
-    Console.WriteLine($" Kady członek drużyny otrzyma {racje / czlonkowie} racji");
-    Console.WriteLine($"Po podziale zostanie {racje % czlonkowie} racji");
-    Console.WriteLine($"Dziennie na drużynę przypadnie {racje / dniWyprawy} racji");
-    Console.WriteLine($"Średnio dziennie przypadnie {racje / czlonkowie / dniWyprawy} racji na osobę");
+    if (wiek < 0)
+    {
+        Console.WriteLine("Niepoprawny wiek.");
+    }
+    else if (wiek <= 12)
+    {
+        Console.WriteLine("Dziecko");
+    }
+    else if (wiek <= 17)
+    {
+        Console.WriteLine("Nastolatek");
+    }
+    else if (wiek <= 64)
+    {
+        Console.WriteLine("Osoba dorosła");
+    }
+    else
+    {
+        Console.WriteLine("Senior");
+    }
 }
 
 void Zadanie4()
 {
-    Console.WriteLine("\nPodaj liczbę zycia: ");
+    Console.Write("Podaj punkty życia: ");
     int zycie = int.Parse(Console.ReadLine()!);
-    Console.WriteLine("Podaj liczbę mikstur: ");
-    int mikstury = int.Parse(Console.ReadLine()!);
-    Console.WriteLine("Czy masz klucz? (tak/nie): ");
+
+    Console.Write("Czy masz klucz? (tak/nie): ");
     bool maKlucz = Console.ReadLine()!.ToLower() == "tak";
-    Console.WriteLine("Czy masz mapę? (tak/nie): ");
-    bool maMape =  Console.ReadLine()!.ToLower() == "tak";
 
-    bool zyje = zycie > 0;
-    bool maPelneZdrowie = zycie == 100;
-    bool maZaopatrzenie = mikstury > 0;
-    bool maPrzedmiotNawigazyjny = maKlucz || maMape;
-    bool gotowyDoWyprawy = zyje && maPelneZdrowie && maZaopatrzenie && maPrzedmiotNawigazyjny;
+    Console.Write("Czy znasz hasło? (tak/nie): ");
+    bool znaHaslo = Console.ReadLine()!.ToLower() == "tak";
 
-    Console.WriteLine($"\n=== Stan postaci ===");
-    Console.WriteLine($"Żyje: {zyje}");
-    Console.WriteLine($"Wymaga leczenia {!maPelneZdrowie}");
-    Console.WriteLine($"Ma zaopatrzenie: {maZaopatrzenie}");
-    Console.WriteLine($"Ma klucz lub mapę: {maPrzedmiotNawigazyjny}");
-    Console.WriteLine($"Gotowy do wyprawy: {gotowyDoWyprawy}");
+    Console.BackgroundColor = ConsoleColor.DarkBlue;
+    Console.ForegroundColor = ConsoleColor.White;
+    Console.WriteLine("\n=== Wejście do lochu ===");
+    Console.ResetColor();
+
+    if (zycie <= 0)
+    {
+        Console.ForegroundColor = ConsoleColor.Red;
+        Console.WriteLine("Bohater nie może wejść, ponieważ nie żyje.");
+    }
+    else if (zycie > 0 && (maKlucz || znaHaslo))
+    {
+        Console.ForegroundColor = ConsoleColor.Green;
+        Console.WriteLine("Bohater może wejść do lochu.");
+    }
+    else
+    {
+        Console.ForegroundColor = ConsoleColor.Yellow;
+        Console.WriteLine("Bohater nie ma sposobu otwarcia drzwi.");
+    }
+
+    Console.ResetColor();
 }
 
 void Zadanie5()
 {
-    Console.WriteLine("Podaj imię bohatera: ");
-    string imie = Console.ReadLine()!;
-    Console.WriteLine("Podaj maksymalne punkty życia: ");
-    int maxZycie = int.Parse(Console.ReadLine()!);
-    Console.WriteLine("Podaj aktualne punkty życia: ");
-    int aktualneZycie = int.Parse(Console.ReadLine()!);
-    Console.WriteLine("Podaj podstawowe obrażenia broni");
-    int obrazenia = int.Parse(Console.ReadLine()!);
-    Console.WriteLine("Podaj premię do siły: ");
-    int premia = int.Parse(Console.ReadLine()!);
-    Console.WriteLine("Podaj mnożnik ataku spejcalnego: ");
-    double mnoznik = double.Parse(Console.ReadLine()!);
-    Console.WriteLine("Podaj liczbę wykonywanych zwykłych ataków: ");
-    int liczbaAtakow = int.Parse(Console.ReadLine()!);
+    Console.Write("Podaj aktualne punkty życia: ");
+    int zycie = int.Parse(Console.ReadLine()!);
 
-    Console.WriteLine($"\n=== Raport z walki ===");
-    Console.WriteLine($"Bohater: {imie}");
-    Console.WriteLine($"Zdrowie: {aktualneZycie}/{maxZycie} {(aktualneZycie / (double)maxZycie * 100):F2}%");
-    Console.WriteLine($"Żyje: {aktualneZycie > 0} ");
-    Console.WriteLine($"Pełne zdrowie: {aktualneZycie == maxZycie}");
+    Console.Write("Podaj obrażenia broni: ");
+    int obrazenia = int.Parse(Console.ReadLine()!);
+
+    Console.Write("Czy masz miksturę? (tak/nie): ");
+    bool maMiksture = Console.ReadLine()!.ToLower() == "tak";
+
+    Console.WriteLine("\n=== Wybierz akcję ===");
+    Console.WriteLine("1. Atak");
+    Console.WriteLine("2. Leczenie");
+    Console.WriteLine("3. Ucieczka");
+
+    Console.Write("Akcja: ");
+    string akcja = Console.ReadLine()!;
+
+    Console.WriteLine("\n=== Raport z walki ===");
+
+    if (zycie <= 0)
+    {
+        Console.WriteLine("Przegrałeś walkę, bohater nie żyje.");
+    }
+    else
+    {
+        switch (akcja)
+        {
+            case "1":
+                Console.WriteLine($"Zadano {obrazenia} obrażeń.");
+                break;
+
+            case "2":
+                if (maMiksture)
+                {
+                    Console.WriteLine("Bohater używa mikstury leczenia.");
+                }
+                else
+                {
+                    Console.WriteLine("Nie masz mikstury.");
+                }
+
+                break;
+
+            case "3":
+                Console.WriteLine("Bohater ucieka z walki.");
+                break;
+
+            default:
+                Console.WriteLine("Nieznana akcja.");
+                break;
+        }
+
+        if (zycie < 20)
+        {
+            Console.WriteLine("Uwaga! Niski poziom zdrowia.");
+        }
+    }
 }
 
 void Zadanie6()
 {
-    const double MaxWagaPlecaka = 30.0;
-
     Console.Write("Podaj imię bohatera: ");
     string imie = Console.ReadLine()!;
-    Console.Write("Podaj klasę bohatera: ");
-    string Klasa = Console.ReadLine()!;
-    Console.Write("Podaj maksymalne punkty życia: ");
-    int maxZdrowie = int.Parse(Console.ReadLine()!);
-    Console.Write("Podaj aktualne punkty życia: ");
-    int zdrowie = int.Parse(Console.ReadLine()!);
-    Console.Write("Podaj podstawowe obrażenia broni: ");
-    int obrazenia = int.Parse(Console.ReadLine()!);
-    Console.Write("Podaj mnożnik ataku specjalnego: ");
-    double mnoznikAtaku = double.Parse(Console.ReadLine()!);
-    Console.Write("Podaj wagę ekwipunku: ");
-    double wagaEkwipunku = double.Parse(Console.ReadLine()!);
-    Console.Write("Podaj ilość doświadczenia: ");
-    decimal doswiadczenie = decimal.Parse(Console.ReadLine()!);
-    Console.Write("Czy bohater ma tarczę? (tak/nie): ");
-    bool maTarcze = Console.ReadLine()!.Trim().ToLower() == "tak";
 
-    if (zdrowie <= 0)
+    Console.Write("Podaj punkty życia: ");
+    int zycie = int.Parse(Console.ReadLine()!);
+
+    Console.Write("Podaj poziom bohatera: ");
+    int poziom = int.Parse(Console.ReadLine()!);
+
+    Console.Write("Podaj ilość złota: ");
+    int zloto = int.Parse(Console.ReadLine()!);
+
+    Console.Write("Podaj liczbę mikstur: ");
+    int mikstury = int.Parse(Console.ReadLine()!);
+
+    Console.Write("Czy masz mapę? (tak/nie): ");
+    bool maMape = Console.ReadLine()!.ToLower() == "tak";
+
+    Console.Write("Czy masz kompas? (tak/nie): ");
+    bool maKompas = Console.ReadLine()!.ToLower() == "tak";
+
+    bool zyje = zycie > 0;
+    bool maNiskiPoziomZdrowia = zyje && zycie < 25;
+    bool mozeWyruszyc = zyje && (maMape || maKompas);
+    bool jestBogaty = zloto >= 100;
+    bool gotowyDoWalki = zyje && mikstury > 0;
+
+    string stan = zyje ? "Żyje" : "Nie żyje";
+    string mapa = maMape ? "TAK" : "NIE";
+    string kompas = maKompas ? "TAK" : "NIE";
+
+    Console.WriteLine();
+
+    Console.BackgroundColor = ConsoleColor.DarkBlue;
+    Console.ForegroundColor = ConsoleColor.White;
+
+    Console.WriteLine("╔══════════════════════════════════════════╗");
+    Console.WriteLine("║              KARTA BOHATERA              ║");
+    Console.WriteLine("╠══════════════════════════════════════════╝");
+
+    Console.ResetColor();
+
+    Console.WriteLine($"║ Bohater:              {imie}");
+    Console.WriteLine($"║ Poziom:               {poziom}");
+
+    if (!zyje)
     {
-        Console.WriteLine("Maksymalne zdrowie musi być większe od zera, umierasz powoli w mękach");
-        return;
+        Console.ForegroundColor = ConsoleColor.Red;
+    }
+    else if (maNiskiPoziomZdrowia)
+    {
+        Console.ForegroundColor = ConsoleColor.Yellow;
+    }
+    else
+    {
+        Console.ForegroundColor = ConsoleColor.Green;
     }
 
-    double obrazeniaSpecjalne = obrazenia * mnoznikAtaku;
-    double procentZdrowia = (double)zdrowie / maxZdrowie * 100;
-    double wolneMiejsce = MaxWagaPlecaka - wagaEkwipunku;
+    Console.WriteLine($"║ Zdrowie:              {zycie}");
+    Console.ResetColor();
 
-    bool maPelneZdrowie = zdrowie == maxZdrowie;
-    bool mozeWyruszyc = wolneMiejsce >= 0 && (maTarcze || obrazenia > 0);
-
-
-    Console.WriteLine("\n╔══════════════════════════════════════════╗");
-    Console.WriteLine("║              KARTA POSTACI               ║");
-    Console.WriteLine("╠══════════════════════════════════════════╝");
-    Console.WriteLine($"║ Bohater:              {imie}");
-    Console.WriteLine($"║ Symbol klasy:         {Klasa}");
-    Console.WriteLine($"║ Zdrowie:              {zdrowie}/{maxZdrowie}");
-    Console.WriteLine($"║ Procent zdrowia:      {procentZdrowia:F2}% ");
-    Console.WriteLine($"║ Obrażenia całkowite:  {obrazenia}");
-    Console.WriteLine($"║ Obrażenia specjalne:  {obrazeniaSpecjalne:F2}");
-    Console.WriteLine($"║ Wolne miejsce:        {wolneMiejsce:F2} kg");
-    Console.WriteLine($"║ Doświadczenie:        {doswiadczenie:F2}");
+    Console.WriteLine($"║ Złoto:                {zloto}");
+    Console.WriteLine($"║ Mikstury:             {mikstury}");
+    Console.WriteLine($"║ Ma mapę:              {mapa}");
+    Console.WriteLine($"║ Ma kompas:            {kompas}");
     Console.WriteLine("╠══════════════════════════════════════════");
-    Console.WriteLine($"║ Ma pełne zdrowie:     {maPelneZdrowie}");
-    Console.WriteLine($"║ Ma aktywną tarczę:    {maTarcze}");
+    Console.WriteLine($"║ Stan:                 {stan}");
+    Console.WriteLine($"║ Niskie zdrowie:       {maNiskiPoziomZdrowia}");
     Console.WriteLine($"║ Może wyruszyć:        {mozeWyruszyc}");
+    Console.WriteLine($"║ Jest bogaty:          {jestBogaty}");
+    Console.WriteLine($"║ Gotowy do walki:      {gotowyDoWalki}");
     Console.WriteLine("╚══════════════════════════════════════════╝");
+
+    if (!zyje)
+    {
+        Console.ForegroundColor = ConsoleColor.Red;
+        Console.WriteLine("Bohater nie żyje.");
+    }
+    else if (maNiskiPoziomZdrowia)
+    {
+        Console.ForegroundColor = ConsoleColor.Yellow;
+        Console.WriteLine("Bohater jest ranny.");
+    }
+    else
+    {
+        Console.ForegroundColor = ConsoleColor.Green;
+        Console.WriteLine("Bohater jest w dobrej formie.");
+    }
+
+    Console.ResetColor();
+
+    Console.WriteLine("\n=== Wybierz akcję ===");
+    Console.WriteLine("1. Sprawdź stan");
+    Console.WriteLine("2. Rozpocznij wyprawę");
+    Console.WriteLine("3. Przygotuj miksturę");
+    Console.WriteLine("4. Odpocznij");
+
+    Console.Write("Akcja: ");
+    string akcja = Console.ReadLine()!;
+
+    switch (akcja)
+    {
+        case "1":
+            Console.WriteLine($"Stan bohatera: {stan}");
+            Console.WriteLine($"Punkty życia: {zycie}");
+            break;
+
+        case "2":
+            if (mozeWyruszyc)
+            {
+                Console.ForegroundColor = ConsoleColor.Green;
+                Console.WriteLine("Bohater rozpoczyna wyprawę.");
+            }
+            else
+            {
+                Console.ForegroundColor = ConsoleColor.Red;
+
+                if (!zyje)
+                {
+                    Console.WriteLine("Nie możesz wyruszyć, nie żyjesz.");
+                }
+                else
+                {
+                    Console.WriteLine("Nie masz mapy ani kompasu.");
+                }
+            }
+
+            Console.ResetColor();
+            break;
+
+        case "3":
+            if (!zyje)
+            {
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine("Bohater nie żyje.");
+            }
+            else if (mikstury > 0)
+            {
+                Console.ForegroundColor = ConsoleColor.Green;
+                Console.WriteLine("Mikstura jest gotowa do użycia.");
+            }
+            else
+            {
+                Console.ForegroundColor = ConsoleColor.Yellow;
+                Console.WriteLine("Nie masz żadnej mikstury.");
+            }
+
+            Console.ResetColor();
+            break;
+
+        case "4":
+            if (zyje)
+            {
+                Console.ForegroundColor = ConsoleColor.Green;
+                Console.WriteLine("Bohater odpoczywa.");
+            }
+            else
+            {
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine("Bohater odpoczywa już na zawsze.");
+            }
+
+            Console.ResetColor();
+            break;
+
+        default:
+            Console.WriteLine("Nieznana akcja.");
+            break;
+    }
 }

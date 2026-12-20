@@ -1,0 +1,144 @@
+
+<!doctype html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bash - Student IT Knowledge Base</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <header>
+        <h1>Bash — UKOS</h1>
+        <p>Podstawowe polecenia terminala Bash.</p>
+
+        <nav>
+            <a href="../index.html">Strona główna</a>
+            <a href="bash.html">Bash</a>
+            <a href="git.html">Git</a>
+            <a href="dotnet-cli.html">.NET CLI</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Wprowadzenie</h2>
+
+            <p>
+                <strong>Bash</strong> to powłoka systemowa,
+                która pozwala wykonywać polecenia,
+                zarządzać plikami i katalogami.
+            </p>
+        </section>
+
+        <section>
+            <h2>Podstawowe polecenia</h2>
+
+            <div class="table-scroll">
+                <table class="command-table">
+                    <caption>Polecenia terminala Bash</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Polecenie</th>
+                            <th scope="col">Przykład</th>
+                            <th scope="col">Opis</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>pwd</code></td>
+                            <td><code>pwd</code></td>
+                            <td>Wyświetla ścieżkę bieżącego katalogu.</td>
+                        </tr>
+                        <tr>
+                            <td><code>ls</code></td>
+                            <td><code>ls -la</code></td>
+                            <td>Wyświetla zawartość katalogu,
+                                również pliki ukryte.</td>
+                        </tr>
+                        <tr>
+                            <td><code>cd</code></td>
+                            <td><code>cd docs</code></td>
+                            <td>Zmienia bieżący katalog.</td>
+                        </tr>
+                        <tr>
+                            <td><code>mkdir</code></td>
+                            <td><code>mkdir projekt</code></td>
+                            <td>Tworzy nowy katalog.</td>
+                        </tr>
+                        <tr>
+                            <td><code>touch</code></td>
+                            <td><code>touch plik.txt</code></td>
+                            <td>Tworzy pusty plik, jeśli nie istnieje.</td>
+                        </tr>
+                        <tr>
+                            <td><code>cp</code></td>
+                            <td><code>cp plik.txt kopia.txt</code></td>
+                            <td>Kopiuje plik.</td>
+                        </tr>
+                        <tr>
+                            <td><code>mv</code></td>
+                            <td><code>mv plik.txt nowy.txt</code></td>
+                            <td>Przenosi plik lub zmienia jego nazwę.</td>
+                        </tr>
+                        <tr>
+                            <td><code>rm</code></td>
+                            <td><code>rm kopia.txt</code></td>
+                            <td>Usuwa wskazany plik.</td>
+                        </tr>
+                        <tr>
+                            <td><code>cat</code></td>
+                            <td><code>cat nowy.txt</code></td>
+                            <td>Wyświetla zawartość pliku.</td>
+                        </tr>
+                        <tr>
+                            <td><code>clear</code></td>
+                            <td><code>clear</code></td>
+                            <td>Czyści widok terminala.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Bezpieczna praca w terminalu</h2>
+
+            <ul>
+                <li>Sprawdzaj bieżący katalog za pomocą
+                    <code>pwd</code>.</li>
+                <li>Przed usunięciem plików sprawdź ich nazwy.</li>
+                <li>Nie wykonuj poleceń, których nie rozumiesz.</li>
+                <li>Twórz kopie zapasowe ważnych plików.</li>
+            </ul>
+
+            <p class="info-note">
+                Polecenie <code>rm</code> usuwa pliki bez
+                przenoszenia ich do kosza.
+                Zachowaj <em>szczególną ostrożność</em>.
+            </p>
+        </section>
+
+        <section>
+            <h2>Dokumentacja</h2>
+
+            <ul>
+                <li>
+                    <a href="../docs/ukos/bash.md">
+                        Oryginalna ściąga Markdown
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.gnu.org/software/bash/manual/">
+                        GNU Bash Manual
+                    </a>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Student IT Knowledge Base — projekt edukacyjny.</p>
+    </footer>
+</body>
+</html>

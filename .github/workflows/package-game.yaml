@@ -19,6 +19,8 @@ jobs:
             artifact-name: bestiary-windows-x64
           - runtime: linux-x64
             artifact-name: bestiary-linux-x64
+          - runtime: osx-arm64
+            artifact-name: bestiary-osx-arm64
 
     steps:
       - name: Checkout repository

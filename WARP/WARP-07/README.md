@@ -1,0 +1,1 @@
+Plik yml znajduje się w katalogu domowym repozytorium :>>

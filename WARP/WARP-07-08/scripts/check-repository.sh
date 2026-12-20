@@ -19,7 +19,7 @@ if [[ ! -f "$PROJECT_PATH" ]]; then
   exit 1
 fi
 
-if [[ ! -s "README.md" ]]; then
+if [[ ! -s "WARP/WARP-07-08/README.md" ]]; then
   # Przerwij pracę, jeżeli README nie istnieje lub jest pusty.
   echo "ERROR: README.md is missing or empty."
   exit 1

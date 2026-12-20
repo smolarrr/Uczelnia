@@ -38,22 +38,6 @@ public class MapRenderer
         canvas.SetPixel(player.X * 2, player.Y, Color.Cyan1);
 
         AnsiConsole.Write(canvas);
-        
-        // Console.WriteLine("=== RUINY / MAPA ZNAKOWA ===\n");
-
-        // for (int y = 0; y <= 9; y++)
-        // {
-        //     for (int x = 0; x <= 11; x++)
-        //     {
-        //         Monster? monster = FindMonster(x, y, monsters);
-        //         if (x == 0 || x == 11 || y == 0 || y == 9) Console.Write('#');
-        //         else if (player.X == x && player.Y == y) Console.Write('@');
-        //         else if (monster != null) Console.Write(monster.Symbol);
-        //         else Console.Write('.');
-        //     }
-
-        //     Console.WriteLine();
-        // }
     }
 
     private Monster? FindMonster(int x, int y, List<Monster> monsters)
@@ -71,5 +55,17 @@ public class MapRenderer
         if (threat == "niski") return Color.Green;
         if (threat == "średni") return Color.Yellow;
         return Color.Red;
+    }
+
+    private Color TileColor(TileType tileType)
+    {
+        return tileType switch
+        {
+            TileType.Floor => Color.Gray,
+            TileType.Water => Color.Blue,
+            TileType.Lava => Color.Red,
+            TileType.Wall => Color.Gray,
+            _ => Color.Black
+        };
     }
 }

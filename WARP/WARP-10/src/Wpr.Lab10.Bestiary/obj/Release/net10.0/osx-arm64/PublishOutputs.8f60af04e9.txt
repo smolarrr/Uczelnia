@@ -1,0 +1,6 @@
+/Users/r/Desktop/PJATK/Zadania/WARP/WARP-10/src/Wpr.Lab10.Bestiary/artifacts/osx-arm64/Assets/Monsters/rat.png
+/Users/r/Desktop/PJATK/Zadania/WARP/WARP-10/src/Wpr.Lab10.Bestiary/artifacts/osx-arm64/Assets/Monsters/skeleton.png
+/Users/r/Desktop/PJATK/Zadania/WARP/WARP-10/src/Wpr.Lab10.Bestiary/artifacts/osx-arm64/Assets/Monsters/slime.png
+/Users/r/Desktop/PJATK/Zadania/WARP/WARP-10/src/Wpr.Lab10.Bestiary/artifacts/osx-arm64/Data/monsters.csv
+/Users/r/Desktop/PJATK/Zadania/WARP/WARP-10/src/Wpr.Lab10.Bestiary/artifacts/osx-arm64/Data/tiles.csv
+/Users/r/Desktop/PJATK/Zadania/WARP/WARP-10/src/Wpr.Lab10.Bestiary/artifacts/osx-arm64/Wpr.Lab10.Bestiary

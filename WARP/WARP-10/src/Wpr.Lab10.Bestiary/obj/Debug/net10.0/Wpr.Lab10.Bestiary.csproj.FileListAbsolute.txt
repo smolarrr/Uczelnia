@@ -47,3 +47,4 @@ D:/git/WARP2627/examples/lab-10/start/src/Wpr.Lab10.Bestiary/obj/Debug/net10.0/W
 /Users/r/Desktop/PJATK/Zadania/WARP/WARP-10/src/Wpr.Lab10.Bestiary/bin/Debug/net10.0/SixLabors.ImageSharp.dll
 /Users/r/Desktop/PJATK/Zadania/WARP/WARP-10/src/Wpr.Lab10.Bestiary/bin/Debug/net10.0/Spectre.Console.Ansi.dll
 /Users/r/Desktop/PJATK/Zadania/WARP/WARP-10/src/Wpr.Lab10.Bestiary/bin/Debug/net10.0/Spectre.Console.ImageSharp.dll
+/Users/r/Desktop/PJATK/Zadania/WARP/WARP-10/src/Wpr.Lab10.Bestiary/bin/Debug/net10.0/Data/tiles.csv

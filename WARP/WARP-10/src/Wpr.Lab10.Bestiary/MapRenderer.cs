@@ -3,7 +3,7 @@ namespace Wpr.Lab10.Bestiary;
 
 public class MapRenderer
 {
-    public void Draw(Player player, List<Monster> monsters)
+    public void Draw(Player player, List<Monster> monsters, List<Tile> tiles)
     {
         Canvas canvas = new Canvas(24, 12);
 
@@ -11,7 +11,7 @@ public class MapRenderer
         {
             for (int x = 0; x < 24; x++)
             {
-                canvas.SetPixel(x, y, Color.Black);
+                canvas.SetPixel(x, y, TileColor(TileType.Floor));;
             }
         }
 
@@ -26,7 +26,10 @@ public class MapRenderer
             canvas.SetPixel(0, y, Color.Blue);
             canvas.SetPixel(23, y, Color.Blue);
         }
-
+        foreach (Tile tile in tiles)
+        {
+            canvas.SetPixel(tile.X * 2, tile.Y, TileColor(tile.Type));
+        }
         foreach (Monster monster in monsters)
         {
             canvas.SetPixel(
@@ -53,19 +56,25 @@ public class MapRenderer
     private Color ThreatColor(string threat)
     {
         if (threat == "niski") return Color.Green;
-        if (threat == "średni") return Color.Yellow;
-        return Color.Red;
+        if (threat == "średni")
+{
+            return Color.Yellow;
+        }
+        else
+        {
+            return Color.Red;
+        }
     }
 
-    private Color TileColor(TileType tileType)
+    public Color TileColor(TileType type)
     {
-        return tileType switch
+        return type switch
         {
-            TileType.Floor => Color.Gray,
+            TileType.Floor => Color.Grey,
             TileType.Water => Color.Blue,
             TileType.Lava => Color.Red,
-            TileType.Wall => Color.Gray,
-            _ => Color.Black
+            TileType.Wall => Color.Grey23,
+            _ => Color.Grey
         };
     }
 }

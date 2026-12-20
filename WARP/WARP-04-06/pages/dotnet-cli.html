@@ -1,0 +1,146 @@
+
+<!doctype html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>.NET CLI - Student IT Knowledge Base</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <header>
+        <h1>.NET CLI — PRG1</h1>
+        <p>Podstawowe polecenia platformy .NET.</p>
+
+        <nav>
+            <a href="../index.html">Strona główna</a>
+            <a href="bash.html">Bash</a>
+            <a href="git.html">Git</a>
+            <a href="dotnet-cli.html">.NET CLI</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Wprowadzenie</h2>
+
+            <p>
+                <strong>.NET CLI</strong> to interfejs
+                wiersza poleceń, który umożliwia tworzenie,
+                budowanie i uruchamianie aplikacji .NET.
+            </p>
+        </section>
+
+        <section>
+            <h2>Podstawowe polecenia</h2>
+
+            <div class="table-scroll">
+                <table class="command-table">
+                    <caption>Polecenia .NET CLI</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Polecenie</th>
+                            <th scope="col">Przykład</th>
+                            <th scope="col">Opis</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>dotnet --version</code></td>
+                            <td><code>dotnet --version</code></td>
+                            <td>Wyświetla wersję używanego SDK.</td>
+                        </tr>
+                        <tr>
+                            <td><code>dotnet --list-sdks</code></td>
+                            <td><code>dotnet --list-sdks</code></td>
+                            <td>Wyświetla listę zainstalowanych SDK.</td>
+                        </tr>
+                        <tr>
+                            <td><code>dotnet new list</code></td>
+                            <td><code>dotnet new list</code></td>
+                            <td>Wyświetla dostępne szablony projektów.</td>
+                        </tr>
+                        <tr>
+                            <td><code>dotnet new console</code></td>
+                            <td><code>dotnet new console -o HelloWorld</code></td>
+                            <td>Tworzy nową aplikację konsolową.</td>
+                        </tr>
+                        <tr>
+                            <td><code>dotnet restore</code></td>
+                            <td><code>dotnet restore</code></td>
+                            <td>Przywraca zależności projektu.</td>
+                        </tr>
+                        <tr>
+                            <td><code>dotnet build</code></td>
+                            <td><code>dotnet build</code></td>
+                            <td>Buduje projekt.</td>
+                        </tr>
+                        <tr>
+                            <td><code>dotnet run</code></td>
+                            <td><code>dotnet run</code></td>
+                            <td>Uruchamia aplikację.</td>
+                        </tr>
+                        <tr>
+                            <td><code>dotnet clean</code></td>
+                            <td><code>dotnet clean</code></td>
+                            <td>Usuwa pliki wygenerowane podczas budowania.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Tworzenie aplikacji konsolowej</h2>
+
+            <ol>
+                <li>Sprawdź wersję zainstalowanego SDK.</li>
+                <li>Utwórz nowy projekt konsolowy.</li>
+                <li>Przejdź do katalogu projektu.</li>
+                <li>Przywróć zależności i zbuduj projekt.</li>
+                <li>Uruchom aplikację.</li>
+            </ol>
+
+            <h3>Przykładowa sekwencja poleceń</h3>
+
+            <pre><code>dotnet --version
+dotnet new console -o HelloWorld
+cd HelloWorld
+dotnet restore
+dotnet build
+dotnet run</code></pre>
+
+            <h3>Oczekiwany wynik</h3>
+
+            <pre><code>Hello, World!</code></pre>
+
+            <p class="info-note">
+                Do tworzenia i budowania projektów
+                potrzebne jest <strong>.NET SDK</strong>,
+                a nie tylko środowisko uruchomieniowe.
+            </p>
+        </section>
+
+        <section>
+            <h2>Dokumentacja</h2>
+
+            <ul>
+                <li>
+                    <a href="../docs/prg1/dotnet-cli.md">
+                        Oryginalna ściąga Markdown
+                    </a>
+                </li>
+                <li>
+                    <a href="https://learn.microsoft.com/en-us/dotnet/core/tools/">
+                        Oficjalna dokumentacja .NET CLI
+                    </a>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Student IT Knowledge Base — projekt edukacyjny.</p>
+    </footer>
+</body>
+</html>

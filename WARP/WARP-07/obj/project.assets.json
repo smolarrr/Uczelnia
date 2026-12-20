@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/r/Desktop/PJATK/Zadania/WARP/Zadania/Zadania.csproj",
+      "projectUniqueName": "/Users/r/Desktop/PJATK/Zadania/WARP/WARP-07/Zadania.csproj",
       "projectName": "Zadania",
-      "projectPath": "/Users/r/Desktop/PJATK/Zadania/WARP/Zadania/Zadania.csproj",
+      "projectPath": "/Users/r/Desktop/PJATK/Zadania/WARP/WARP-07/Zadania.csproj",
       "packagesPath": "/Users/r/.nuget/packages/",
-      "outputPath": "/Users/r/Desktop/PJATK/Zadania/WARP/Zadania/obj/",
+      "outputPath": "/Users/r/Desktop/PJATK/Zadania/WARP/WARP-07/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/r/.nuget/NuGet/NuGet.Config"
